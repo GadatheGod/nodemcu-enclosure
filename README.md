@@ -5,7 +5,9 @@ ESP8266), designed in [SolidCraft](https://getartcraft.com/apps/solidcraft)
 and driven end-to-end by a local LLM over MCP (see
 [Designed by a local LLM](#designed-by-a-local-llm)).
 
-![iso render](docs/render_iso.png)
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2374555e-c337-4ab7-b3a5-dd8b4da61d8d" />
+
 
 ![drawing](docs/drawing.png)
 
